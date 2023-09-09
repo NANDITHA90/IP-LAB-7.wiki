@@ -10,9 +10,9 @@
 - ![image](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/0eb05292-8cf6-4cba-8ece-c4e10156bbed)
 
 
-## Concept
+### Concept
 
-**1)** Using **RIP protocol** to enable the communications between all the systems.
+## **1)** Using **RIP protocol** to enable the communications between all the systems.
 
 - **Router - 0** (Connection from Router-0 to **Router-1, Router-2** (all other Routers))
   - ![image](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/44e32668-598b-46ff-be53-c8daeb5f0553)
