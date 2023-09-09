@@ -117,15 +117,18 @@
 
 ## **4)** Create an ACL rule to block any one network from accessing only the telnet protocol of that router. But all other devices from other networks should be able to take telnet after this rule. 
 
+- (**Blocking** any one network from accessing only the telnet protocol of that router)
+![image](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/20329c7a-10f5-482b-b509-61e6ecff6391)
+
   - ![image](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/103876d2-3cc4-43be-bef1-1b1e01372014)
+
   - Getting an **error message** ( Network(B) is supposed to be blocked from Telnet access, this Telnet attempt should fail with an error message.)
     - ![image](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/a746df19-d79c-4a66-8f28-47df9c198491)
 
-  - Now trying from another Router0 to the same router which got blocked : **(Now it Works from this Router )**
+  - Now trying from another **Router0** to the same router which got blocked : **(Now it **Works** from this Router )**
     - ![image](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/e6022f1b-7beb-469f-a538-0e13b6436338)
 
   - Now trying from another Router3 to the same router which got blocked : **(Now it Works from this Router )**
     - ![image](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/91b76c1d-6376-4b7d-b84a-a8bdcc3602e9)
 
-![image](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/20329c7a-10f5-482b-b509-61e6ecff6391)
 
