@@ -95,3 +95,14 @@
   - **interface serial 0/1/0**  ( for entering into the configuration mode for a specific serial interface)
   - **ip access-group 110 in**  ( The keyword **"in"** specifies that the ACL should be applied to incoming traffic on the interface.)
 
+- Now, we can observe that the IP Traffic cannot go to Network(B) at Host (B1) from Network(A):
+![Screenshot (394)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/2754d95d-6457-46eb-8255-bb0ef4c7755e)
+![Screenshot (395)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/6c4b930f-b031-461b-871e-aa0015abedb2)
+![Screenshot (396)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/f71ae3a2-77d1-467c-9d3d-88f65dda90cb)
+![Screenshot (397)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/3ca7ad61-6e3e-43d4-aab6-987638bf500a)
+![Screenshot (398)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/4985337c-aab4-4c4b-bd6f-1c6b1d919f1e)
+
+- Now, we can also observe that the IP Traffic can go to Network(B) at Host (B2) from Network(A):
+![Screenshot (400)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/0b32ba10-947d-4d37-b13f-af99267c53f8)
+![Screenshot (401)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/c6de3dbd-9811-4e36-8d60-d15b647e4b2f)
+![Screenshot (402)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/f630865a-c2d6-4398-8eea-2b207513ff36)
