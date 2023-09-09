@@ -82,3 +82,16 @@
 
 - **Network(A)** --------(packet should be received)---------> **Network(B)[B2]**
  ![e1Screenshot (364)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/c0eef303-251d-48fc-a1dd-a36f1ca7e648)
+
+- At **Router0**, where the **packets enter through 12.1.1.1**, should be **Blocked**.
+- The Packets of **Network(A)** **(192.168.2.0)** should be Blocked which are going to **get received** by **Host (B1)** **(192.168.1.11)** :
+  - **access-list 110 deny ip 192.168.2.0 0.0.0.255 host 192.168.1.11**
+
+![image](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/926d1089-f8c4-4545-a436-7e4d5b471d09)
+
+- But, the **Host (B2)** should receive Packets from the **Network(A)**.
+- Have to **Permit access** from **Network(A)** to **Host (B2)**.
+  - **access-list 110 permit ip any any**  (permitting/allowing access for IP traffic from both the Source and the Destination)
+  - **interface serial 0/1/0**  ( for entering into the configuration mode for a specific serial interface)
+  - **ip access-group 110 in**  ( The keyword **"in"** specifies that the ACL should be applied to incoming traffic on the interface.)
+
