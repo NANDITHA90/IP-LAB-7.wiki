@@ -78,7 +78,7 @@
 ## **2)** Using **ACL** to **Block the traffic** from one whole **network (A)** to an **individual host (B1)** in the other **network(B)**. 
 
 - **Network(A)** --------**/**(packet should not communicate)--------> **Network(B)[B1]**
-- ![eScreenshot (364)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/a12e3644-de4e-4f98-825a-2293efdf41ad)
+ ![eScreenshot (364)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/a12e3644-de4e-4f98-825a-2293efdf41ad)
 
 - **Network(A)** --------(packet should be received)---------> **Network(B)[B2]**
-- ![e1Screenshot (364)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/c0eef303-251d-48fc-a1dd-a36f1ca7e648)
+ ![e1Screenshot (364)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/c0eef303-251d-48fc-a1dd-a36f1ca7e648)
