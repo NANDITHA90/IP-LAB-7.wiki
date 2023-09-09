@@ -10,7 +10,7 @@
 - ![image](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/0eb05292-8cf6-4cba-8ece-c4e10156bbed)
 
 
-### Concept
+# Concept
 
 ## **1)** Using **RIP protocol** to enable the communications between all the systems.
 
