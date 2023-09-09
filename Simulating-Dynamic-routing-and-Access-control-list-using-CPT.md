@@ -24,41 +24,55 @@
   - ![image](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/7a400b11-3f76-4bc1-9dea-a72aa5275dae)
 
 
-- **5)**  All the systems from different networks communicate with each other.
+**All the systems from different networks communicate with each other.**
 
 
-### **Simulation** (Laptop-0 to Laptop-1) : 
-- **1)** Laptop-0 to Switch-0
-  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/d287818a-d6ee-4565-8b80-70507b79b65b)
+### **Simulation** (PC0 to PC4) : **(BLUE PACKET)**
+- **1)** PC0 to Switch-0
+  - ![Screenshot (368)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/3f651f48-d317-463c-8d1c-b1530b9d3393)
+
 - **2)** Switch-0 to Router-0
-  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/d287818a-d6ee-4565-8b80-70507b79b65b)
+  - ![Screenshot (370)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/365ba950-7cf6-4cfa-9c93-480d77adbcb9)
+
 - **3)** Router-0 to Router-1
-  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/18419fb8-52b5-4c2e-8035-6853efd960ac)
-- **4)** Router-1 to Switch-1
-  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/18419fb8-52b5-4c2e-8035-6853efd960ac)
-- **5)** Switch-1 to Laptop-1
-  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/e41161ec-1bef-4571-aac2-0f8353b37f21)
+  - ![Screenshot (371)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/cfb54a1e-a8d3-47fb-bb6b-9dfa85359a95)
+
+- **4)** Router-1 to Router-2
+  - ![Screenshot (372)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/1c69b725-85f0-4a82-9479-8c059fece19c)
+
+- **5)** Router-2 to Switch-2
+  - ![Screenshot (373)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/f5698a9e-be82-4fa1-9fdc-6611a7592e18)
+
+- **6)** Switch-2 to PC4
+  - ![Screenshot (374)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/c2f378d8-321e-4a70-a212-aa5595d8c82a)
+
 
 - Then it Returns : 
-  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/4a491ffa-4fa5-48d8-ad89-69024df76b52)
+  - ![Screenshot (376)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/7fce7ed3-7cef-47f7-a320-a4dbe2512843)
+  - ![Screenshot (377)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/c8d0deb0-537a-42fb-8b0f-4021056bf79d)
 
 
-### **Simulation** (Laptop-1 to Laptop-3) : 
-- **1)** Laptop-1 to Switch-1
-  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/9d6f58f4-b1ce-48a8-85a4-be1c692296f4)
+
+### **Simulation** (PC1 to PC3) : **(VIOLET PACKET)**
+- **1)** PC1 to Switch-1
+  - ![Screenshot (378)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/c675ceda-8d2d-4693-a660-c213315dbafc)
+
 - **2)** Switch-1 to Router-1
-  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/9d6f58f4-b1ce-48a8-85a4-be1c692296f4)
+  - ![Screenshot (379)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/0314fd24-a530-4e86-b18d-086e1eaa4149)
+
 - **3)** Router-1 to Router-2
-  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/9d50d840-6500-4270-b2c6-359df1ee5d85)
-- **4)** Router-2 to Router-3
-  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/2b5b2043-0ee5-44e4-8ad8-6c8be0c73f86)
-- **5)** Router-3 to Switch-3
-  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/34508cac-b923-48f4-a046-a3ce9e5d4473)
-- **6)** Switch-3 to Laptop-3
-  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/b031506b-fbdc-4b1d-a95b-72ae868b092f)
+  - ![Screenshot (380)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/ff23ceb0-4d36-4e6f-bd32-70cda1bd4938)
+
+- **4)** Router-2 to Switch-2
+  - ![Screenshot (381)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/89efdd6e-c2aa-457f-b480-35a58820ac16)
+
+- **5)** Switch-2 to PC3
+  - ![Screenshot (383)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/70855407-8032-42d3-a2ef-ebdecd656a3d)
+
 
 - Then it Returns :
-  - ![image](https://github.com/NANDITHA90/IP-LAB6/assets/85455463/8edd2fed-9756-413d-8023-9a4d0e59321c)
+  - ![Screenshot (384)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/fc18cdcf-e88c-4933-82d1-b6dd622cdccb)
+  - ![Screenshot (385)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/cdd84c74-8e60-4f77-9c18-d6d34107c277)
 
 
 ### The ICMP Packet Travels from **LAPTOP-0** to **LAPTOP-1**, **LAPTOP-2**, **LAPTOP-3** :
