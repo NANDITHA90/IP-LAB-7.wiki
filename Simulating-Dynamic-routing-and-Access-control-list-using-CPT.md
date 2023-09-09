@@ -95,7 +95,7 @@
   - **interface serial 0/1/0**  ( for entering into the configuration mode for a specific serial interface)
   - **ip access-group 110 in**  ( The keyword **"in"** specifies that the ACL should be applied to incoming traffic on the interface.)
 
-- Now, we can observe that the IP Traffic cannot go to Network(B) at Host (B1) from Network(A):
+- Now, we can observe that the IP Traffic **CANNOT TRAVEL** to **Network(B)** at **Host (B1)** from **Network(A)**:
 ![Screenshot (394)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/2754d95d-6457-46eb-8255-bb0ef4c7755e)
 ![Screenshot (395)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/6c4b930f-b031-461b-871e-aa0015abedb2)
 ![Screenshot (396)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/f71ae3a2-77d1-467c-9d3d-88f65dda90cb)
@@ -103,7 +103,29 @@
   - Here the **packet travels back** to the source :
 ![Screenshot (398)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/4985337c-aab4-4c4b-bd6f-1c6b1d919f1e)
 
-- Now, we can also observe that the IP Traffic can go to Network(B) at Host (B2) from Network(A):
+- Now, we can also observe that the **IP Traffic CAN TRAVEL** to **Network(B)** at **Host (B2)** from **Network(A)**:
 ![Screenshot (400)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/0b32ba10-947d-4d37-b13f-af99267c53f8)
 ![Screenshot (401)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/c6de3dbd-9811-4e36-8d60-d15b647e4b2f)
 ![Screenshot (402)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/f630865a-c2d6-4398-8eea-2b207513ff36)
+
+
+## **3)** Configuring telnet connection on any one of the routers. After this configuration, all systems should be able to take telnet of that router.
+
+  - ![image](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/8c688550-dd7e-4088-889e-6a74925d4832)
+  - ![image](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/f20e22bb-79ca-44f5-8fd6-773d9eebdf88)
+ 
+
+## **4)** Create an ACL rule to block any one network from accessing only the telnet protocol of that router. But all other devices from other networks should be able to take telnet after this rule. 
+
+  - ![image](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/103876d2-3cc4-43be-bef1-1b1e01372014)
+  - Getting an **error message** ( Network(B) is supposed to be blocked from Telnet access, this Telnet attempt should fail with an error message.)
+    - ![image](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/a746df19-d79c-4a66-8f28-47df9c198491)
+
+  - Now trying from another Router0 to the same router which got blocked : **(Now it Works from this Router )**
+    - ![image](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/e6022f1b-7beb-469f-a538-0e13b6436338)
+
+  - Now trying from another Router3 to the same router which got blocked : **(Now it Works from this Router )**
+    - ![image](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/91b76c1d-6376-4b7d-b84a-a8bdcc3602e9)
+
+![image](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/20329c7a-10f5-482b-b509-61e6ecff6391)
+
