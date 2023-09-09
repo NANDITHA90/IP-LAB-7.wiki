@@ -110,7 +110,7 @@
 
 
 ## **3)** Configuring telnet connection on any one of the routers. After this configuration, all systems should be able to take telnet of that router.
-
+- Setting a Telnet password to control access. (This password will be required when connecting to the router via Telnet.)
   - ![image](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/8c688550-dd7e-4088-889e-6a74925d4832)
   - ![image](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/f20e22bb-79ca-44f5-8fd6-773d9eebdf88)
  
