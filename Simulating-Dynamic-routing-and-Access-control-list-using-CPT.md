@@ -10,7 +10,7 @@
 - ![image](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/0eb05292-8cf6-4cba-8ece-c4e10156bbed)
 
 
-# Concept
+# CONCEPT
 
 ## **1)** Using **RIP protocol** to enable the communications between all the systems.
 
@@ -75,4 +75,7 @@
   - ![Screenshot (385)](https://github.com/NANDITHA90/IP-LAB-7/assets/85455463/cdd84c74-8e60-4f77-9c18-d6d34107c277)
 
 
+## **2)** Using **ACL** to **Block the traffic** from one whole **network (A)** to an **individual host (B1)** in the other **network(B)**. Except for the individual host(B1), other **hosts (B2)** from that network(B) **should receive** the traffic from the same source **network(A)**. 
 
+Network(A) --------/(packet should not communicate)--------> Network(B)[B1]
+Network(A) --------(packet should be received)---------> Network(B)[B2]
